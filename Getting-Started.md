@@ -1,5 +1,3 @@
-# Getting Started
-
 This page will cover installation and usage of Satchel.
 
 ## Installation
