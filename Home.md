@@ -1,0 +1,43 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/RyanLua/Satchel/raw/main/assets/SatchelWhite.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/RyanLua/Satchel/raw/main/assets/SatchelBlack.png">
+    <img alt="Satchel" src="[assets/SatchelBlack.png](https://github.com/RyanLua/Satchel/raw/main/assets/SatchelBlack.png)">
+  </picture>
+</h1>
+
+Welcome to the Shime wiki! Satchel is a modern open-source alternative to Roblox's default backpack. Satchel aims to be more customizable and easier to use than the default backpack while still having a "vanilla" feel.
+
+### Attributes
+
+| Attribute | Description | Default |
+| :--- | :--- | :--- |
+| BackgroundColor3: [`Color3`](https://create.roblox.com/docs/reference/engine/datatypes/Color3) | Determines the background color of the default inventory window and slots. | `[25, 27, 29]` |
+| BackgroundTransparency: [`number`](https://create.roblox.com/docs/scripting/luau/numbers) | Determines the background transparency of the default inventory window and slots. | 0.3 |
+| CornerRadius: [`UDim`](https://create.roblox.com/docs/reference/engine/datatypes/UDim) | Determines the radius, in pixels, of the default inventory window and slots. | `0, 8` |
+| EquipBorderColor3: [`Color3`](https://create.roblox.com/docs/reference/engine/datatypes/Color3) | Determines the color of the equip border when a slot is equipped. | `[255, 255, 255]` |
+| EquipBorderSizePixel: [`number`](https://create.roblox.com/docs/scripting/luau/numbers) | Determines the pixel width of the equip border when a slot is equipped. | `5` |
+| InsetIconPadding: [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) | Determines whether or not the tool icon is padded in the default inventory window and slots. | True |
+| OutlineEquipBorder: [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) | Determines whether or not the equip border is outline or inset when a slot is equipped. | True |
+| TextColor3: [`Color3`](https://create.roblox.com/docs/reference/engine/datatypes/Color3) | Determines the color of the text in default inventory window and slots. | `[255, 255, 255]` |
+| TextSize: [`number`](https://create.roblox.com/docs/scripting/luau/numbers) | Determines the size of the text in the default inventory window and slots. | `14` |
+| TextStrokeColor3: [`Color3`](https://create.roblox.com/docs/reference/engine/datatypes/Color3) | Determines the color of the text stroke of text in default inventory window and slots. | `[0, 0, 0]` |
+| TextStrokeTransparency: [`number`](https://create.roblox.com/docs/scripting/luau/numbers) | Determines the transparency of the text stroke of text in default chat window and slots. | 0.5 |
+
+### Methods
+
+| IsOpened(): [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) |
+| :--- |
+| Returns whether the inventory is opened or not. |
+
+| SetBackpackEnabled(enabled: boolean): `void` |
+| :--- |
+| Sets whether the backpack gui is enabled or disabled. |
+
+| GetBackpackEnabled(): [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) |
+| :--- |
+| Returns whether the backpack gui is enabled or disabled. |
+
+| GetStateChangedEvent(): [`RBXScriptSignal`](https://create.roblox.com/docs/reference/engine/datatypes/RBXScriptSignal) |
+| :--- |
+| Returns a signal that fires when the inventory is opened or closed. |
