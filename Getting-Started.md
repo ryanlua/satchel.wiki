@@ -10,7 +10,7 @@ Installation of Satchel is easy and painless. Satchel is a drag-and-drop module 
 
 1. Get the Satchel module from the [Creator Marketplace](https://create.roblox.com/marketplace/asset/13947506401).
 
-![CreatorMarketplace](assets/CreatorMarketplace.png)
+![CreatorMarketplace](../blob/main/assets/CreatorMarketplace.png)
 
 2. Open Roblox Studio and create a new place or open an existing place.
 
@@ -24,7 +24,7 @@ Installation of Satchel is easy and painless. Satchel is a drag-and-drop module 
 
 5. Search for `Satchel` created by `WinnersTakesAll` and click on it.
 
-![Toolbox](assets/MarketplaceCard.png)
+![Toolbox](../blob/main/assets/MarketplaceCard.png)
 
 6. Insert `Satchel` into the [Explorer](https://create.roblox.com/docs/studio/explorer) and drag it into [StarterPlayerScripts](https://create.roblox.com/docs/reference/engine/classes/StarterPlayerScripts).
 
@@ -36,17 +36,17 @@ Installation of Satchel is easy and painless. Satchel is a drag-and-drop module 
 
 1. Download the `Satchel.rbxmx` file from [Releases](https://github.com/RyanLua/Satchel/releases).
 
-![GitHubRelease](assets/GitHubReleases.png)
+![GitHubRelease](../blob/main/assets/GitHubReleases.png)
 
 2. Open Roblox Studio and create a new place or open an existing place.
 
 3. Go to [Explorer](https://create.roblox.com/docs/studio/explorer) and right click on [`StarterPlayerScripts`](https://create.roblox.com/docs/reference/engine/classes/StarterPlayerScripts) and click on `Insert from file...`.
 
-![InsertFromFile](assets/InsertFromFile.png)
+![InsertFromFile](../blob/main/assets/InsertFromFile.png)
 
 4. Select the `Satchel.rbxmx` you downloaded from GitHub and click `Open`.
 
-![UploadFile](assets/SelectFile.png)
+![UploadFile](../blob/main/assets/SelectFile.png)
 
 5. Ensure that `Satchel`is in [StarterPlayerScripts](https://create.roblox.com/docs/reference/engine/classes/StarterPlayerScripts).
 
@@ -58,4 +58,4 @@ Use of Satchel after installation is very easy. Just [publish your experience to
 
 ### Customization
 
-To customize Satchel in your experiences, see [documentation](../Documentation). 
+To customize Satchel in your experiences, see [documentation](Documentation). 
