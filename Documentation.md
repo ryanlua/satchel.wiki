@@ -38,4 +38,48 @@ Documentation reference for Satchel.
 
 ## Attributes
 
+### BackgroundColor3
+
+Determines the background color of the default inventory window and slots.
+
+### BackgroundTransparency
+
+Determines the background transparency of the default inventory window and slots.
+
+### CornerRadius
+
+Determines the radius, in pixels, of the default inventory window and slots.
+
+### EquipBorderColor3
+
+Determines the color of the equip border when a slot is equipped. 
+
+### EquipBorderSizePixel
+
+Determines the pixel width of the equip border when a slot is equipped.
+
+### InsetIconPadding
+
+Determines whether or not the tool icon is padded in the default inventory window and slots.
+
+### OutlineEquipBorder
+
+Determines whether or not the equip border is outline or inset when a slot is equipped.
+
+### TextColor3
+
+Determines the color of the text in default inventory window and slots.
+
+### TextSize
+
+Determines the size of the text in the default inventory window and slots.
+
+### TextStrokeColor3
+
+Determines the color of the text stroke of text in default inventory window and slots. 
+
+### TextStrokeTransparency
+
+Determines the transparency of the text stroke of text in default chat window and slots.
+
 ## Methods
