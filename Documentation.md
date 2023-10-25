@@ -40,47 +40,47 @@ Satchel is a reskin of the default BackpackGui located in [CoreGui](https://crea
 
 ### BackgroundColor3
 
-Determines the background color of the default inventory window and slots.
+Determines the background color of the default inventory window and slots. Changing this will update the background color for all elements excluding the search box background for visibility purposes.
 
 ### BackgroundTransparency
 
-Determines the background transparency of the default inventory window and slots.
+Determines the background transparency of the default inventory window and slots. This will change how the hot bar looks in its locked state and the inventory background.
 
 ### CornerRadius
 
-Determines the radius, in pixels, of the default inventory window and slots.
+Determines the radius, in pixels, of the default inventory window and slots. This will affect all elements with a visible rounded corner. The corner radius for the search bar is calculated automatically based on this value.
 
 ### EquipBorderColor3
 
-Determines the color of the equip border when a slot is equipped. 
+Determines the color of the equip border when a slot is equipped. The drag outline color of the slot will not changed by this.
 
 ### EquipBorderSizePixel
 
-Determines the pixel width of the equip border when a slot is equipped.
+Determines the pixel width of the equip border when a slot is equipped. This additionally controls the padding of tool icons.
 
 ### InsetIconPadding
 
-Determines whether or not the tool icon is padded in the default inventory window and slots.
+Determines whether or not the tool icon is padded in the default inventory window and slots. Changing this will change how the tool icon is padded in the slot or not.
 
 ### OutlineEquipBorder
 
-Determines whether or not the equip border is outline or inset when a slot is equipped.
+Determines whether or not the equip border is outline or inset when a slot is equipped. Changing this will make the equip border either border will outline or inset the slot.
 
 ### TextColor3
 
-Determines the color of the text in default inventory window and slots.
+Determines the color of the text in default inventory window and slots. This will change the color of all text.
 
 ### TextSize
 
-Determines the size of the text in the default inventory window and slots.
+Determines the size of the text in the default inventory window and slots. This will change the text size of the tool names and will not change other text like search text, hotkey number, and gamepad hints.
 
 ### TextStrokeColor3
 
-Determines the color of the text stroke of text in default inventory window and slots. 
+Determines the color of the text stroke of text in default inventory window and slots. This will change the color of all text strokes which are visible.
 
 ### TextStrokeTransparency
 
-Determines the transparency of the text stroke of text in default chat window and slots.
+Determines the transparency of the text stroke of text in default chat window and slots. This will change all text strokes in which text strokes are visible.
 
 ## Methods
 
