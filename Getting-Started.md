@@ -75,3 +75,27 @@ Satchel is highly customizable & adjustable with [instance attributes](https://c
 | TextStrokeTransparency: [`number`](https://create.roblox.com/docs/scripting/luau/numbers) | Determines the transparency of the text stroke of text in default chat window and slots. | 0.5 |
 
 ![Attributes](https://github.com/RyanLua/Satchel/assets/80087248/a115e388-de55-4cfa-9c41-63b117df4b74)
+
+### Scripting
+
+Satchel offers access to some of its internal methods and events for scripting purposes. Below see a table with all the methods available.
+
+| IsOpened(): [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) |
+| :--- |
+| Returns whether the inventory is opened or not. |
+
+| SetBackpackEnabled(enabled: boolean): `void` |
+| :--- |
+| Sets whether the backpack gui is enabled or disabled. |
+
+| GetBackpackEnabled(): [`boolean`](https://create.roblox.com/docs/scripting/luau/booleans) |
+| :--- |
+| Returns whether the backpack gui is enabled or disabled. |
+
+| GetStateChangedEvent(): [`RBXScriptSignal`](https://create.roblox.com/docs/reference/engine/datatypes/RBXScriptSignal) |
+| :--- |
+| Returns a signal that fires when the inventory is opened or closed. |
+
+### Documentation
+
+You can see a more detailed version of the attributes and methods listed by seeing [Documentation](../Documentation).
