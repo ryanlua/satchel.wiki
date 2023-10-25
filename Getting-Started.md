@@ -98,4 +98,4 @@ Satchel offers access to some of its internal methods and events for scripting p
 
 ### Documentation
 
-You can see a more detailed version of the attributes and methods listed by seeing [Documentation](../Documentation).
+You can see a more detailed version of the attributes and methods listed by seeing [Documentation](Documentation).
