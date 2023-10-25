@@ -55,3 +55,7 @@ Installation of Satchel is easy and painless. Satchel is a drag-and-drop module 
 ## Usage
 
 Use of Satchel after installation is very easy. Just [publish your experience to Roblox](https://create.roblox.com/docs/production/publishing) and see Satchel live in action.
+
+### Customization
+
+To customize Satchel in your experiences, see [documentation](../Documentation). 
