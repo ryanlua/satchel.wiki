@@ -94,14 +94,6 @@ Returns whether the inventory is opened or not.
 boolean
 ```
 
-#### Code Samples
-
-This code will print whether the inventory is opened or not.
-
-```lua
-
-```
-
 ### SetBackpackEnabled
 
 Sets whether the backpack gui is enabled or disabled.
@@ -118,14 +110,22 @@ enabled: boolean
 void
 ```
 
-#### Code Samples
-
-This code will enable and disable the backpack every 5 seconds.
-
-```lua
-
-```
-
 ### GetBackpackEnabled
 
+Returns whether the backpack gui is enabled or disabled.
+
+#### Returns
+
+```
+boolean
+```
+
 ### GetStateChangedEvent
+
+Returns a signal that fires when the inventory is opened or closed.
+
+#### Returns
+
+```
+RBXScriptSignal
+```
