@@ -83,3 +83,19 @@ Determines the color of the text stroke of text in default inventory window and 
 Determines the transparency of the text stroke of text in default chat window and slots.
 
 ## Methods
+
+### IsOpened
+
+Returns whether the inventory is opened or not.
+
+#### Returns
+
+```
+boolean
+```
+
+### SetBackpackEnabled
+
+### GetBackpackEnabled
+
+### GetStateChangedEvent
