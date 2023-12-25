@@ -1,1 +1,0 @@
-For support, see [SUPPORT](../blob/main/SUPPORT.md).
